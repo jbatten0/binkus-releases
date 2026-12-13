@@ -6,15 +6,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <link>https://raw.githubusercontent.com/jbatten0/binkus-releases/main/appcast.xml</link>
     <sparkle:bundleIdentifier>bm.soundings.desktop</sparkle:bundleIdentifier>
     <item>
-      <title>Binkus 0.9.5</title>
-      <pubDate>Sun, 13 Dec 2026 18:37:21 +0000</pubDate>
-      <sparkle:version>19</sparkle:version>
-      <sparkle:shortVersionString>0.9.5</sparkle:shortVersionString>
+      <title>Binkus 0.9.6</title>
+      <pubDate>Sun, 13 Dec 2026 18:58:49 +0000</pubDate>
+      <sparkle:version>20</sparkle:version>
+      <sparkle:shortVersionString>0.9.6</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/jbatten0/binkus-releases/releases/download/v0.9.5/Binkus-0.9.5.zip" length="9517006" type="application/zip" sparkle:edSignature="rweyR51C26rM0jx5MefEZWXu/ochdKGsqlMA+jJTvdZOG6XUHMqNsaiXrV9nyqg4ORaxMRIIVKmnCdPDbthDBg=="></enclosure>
+      <enclosure url="https://github.com/jbatten0/binkus-releases/releases/download/v0.9.6/Binkus-0.9.6.zip" length="9887177" type="application/zip" sparkle:edSignature="kyPGo8CYC7qxJri0/yEhn2UfuhNqGn7dzQElKFIye9urFrwVDiAn+zgLxW51LXWWajvYw5XLDbcfWtfriUsOAQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: RYxQKVAlVTsrqKn6kqYFnnQPui3T+/+hD2Qi2ACwiDjmcdxK1AtWSw+RbTP2+Zlsj7erROXqcQ97BfT88uM9AQ==
+edSignature: aBLmI/F+swANXoF+p3VXznH0CvJJqAzJ60JnAsNJQE5AC/TfWkLAUfNn6k4gyeNovZz1+I6dHhd7V3t2QIjlCA==
 length: 1179
 -->
